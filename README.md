@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Devu Gupta. Backend and systems engineer, IIIT Gwalior, class of 2028. Focus: storage engines, compilers and ML runtimes. Software engineering intern at KoinX. Contributing to CERN SOFIE and clad. Open to SDE and backend internships.">
+  <img src="./assets/header-light.svg" width="100%" alt="Devu Gupta. Backend and systems engineer, IIIT Gwalior, class of 2028.">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/devugupta/) &nbsp;&middot;&nbsp; [Email](mailto:guptadevu321@gmail.com) &nbsp;&middot;&nbsp; [LeetCode](https://leetcode.com/u/codealpha07/) &nbsp;&middot;&nbsp; [Codeforces](https://codeforces.com/profile/CodeAlpha07)
